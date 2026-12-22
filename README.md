@@ -62,3 +62,4 @@ Set a default index scope on day one. Point it at the folders you actually work 
 Haystack AI is a product name used here for descriptive purposes. Windows, Outlook, and Word are trademarks of Microsoft Corporation. Query results and indexing behavior depend on the folders and accounts you choose to include.
 
 <!-- m:85fe73de39 -->
+
